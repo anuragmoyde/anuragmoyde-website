@@ -31,8 +31,8 @@ export default function ExperiencePage() {
                   {e.org} — <span className="font-normal text-muted-foreground">{e.role}</span>
                 </CardTitle>
                 <Image
-                  src={`/${e.org.split('|')[0].trim().toLowerCase().replace(/\s+/g, '')}.jpg`}
-                  alt={e.org.split('|')[0].trim()}
+                  src={`/${e.org?.split('|')[0]?.trim().toLowerCase().replace(/\s+/g, '')}.jpg`}
+                  alt={e.org?.split('|')[0]?.trim() ?? 'Organization logo'}
                   width={60}
                   height={60}
                   className="object-contain opacity-80 hover:opacity-100 transition-opacity"

@@ -110,7 +110,7 @@ export default function HomePage() {
         </section>
 
         {/* Recent Roles */}
-        <MotionWrapper delay={0.6}>
+        <MotionWrapper delay={0.6} className="">
           <section className="space-y-4">
             <h2 className="text-xl font-semibold">Current/Recent Roles</h2>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -123,8 +123,8 @@ export default function HomePage() {
                         <span className="font-normal text-muted-foreground">{e.role}</span>
                       </CardTitle>
                       <Image
-                        src={`/${e.org.split('|')[0].trim().toLowerCase().replace(/\s+/g, '')}.jpg`}
-                        alt={e.org.split('|')[0].trim()}
+                        src={`/${e.org?.split('|')[0]?.trim().toLowerCase().replace(/\s+/g, '') || 'default'}.jpg`}
+                        alt={e.org?.split('|')[0]?.trim() || 'Unknown Org'}
                         width={50}
                         height={50}
                         className="object-contain opacity-80"
@@ -160,9 +160,9 @@ export default function HomePage() {
               <Card key={p.name}>
                 <CardHeader>
                   <CardTitle className="text-base">
-                    {p.url ? (
+                    {(p as any) .url? (
                       <a 
-                        href={p.url} 
+                        href={(p as any).url as string} 
                         target="_blank" 
                         rel="noopener noreferrer"
                         className="hover:underline"

@@ -1,15 +1,14 @@
 import { NextResponse } from 'next/server'
 import puppeteer from 'puppeteer'
 
-export const runtime = 'edge'
-
 export async function GET(request: Request) {
     try {
         const browser = await puppeteer.connect({
-            browserWSEndpoint: `wss://chrome.browserless.io?token=${process.env.BROWSERLESS_TOKEN}`,
+            browserWSEndpoint: `wss://chrome.browserless.io?token=${process.env['BROWSERLESS_TOKEN']}`,
         })
+
         const page = await browser.newPage()
-        await page.goto(`${process.env.NEXT_PUBLIC_APP_URL}/resume`, {
+        await page.goto(`${process.env['NEXT_PUBLIC_APP_URL']}/resume`, {
             waitUntil: 'networkidle0',
         })
         const pdf = await page.pdf({

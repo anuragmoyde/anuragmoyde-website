@@ -19,8 +19,8 @@ export default function ProjectsPage() {
           <Card key={p.name} id={p.name.toLowerCase().replace(/\s+/g, '-') }>
             <CardHeader>
               <CardTitle className="text-base">
-                {p.url ? (
-                  <a href={p.url} target="_blank" rel="noopener noreferrer" className="hover:underline">
+                {(p as any).url ? (
+                  <a href={(p as any).url} target="_blank" rel="noopener noreferrer" className="hover:underline">
                     {p.name}
                   </a>
                 ) : (

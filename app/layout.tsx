@@ -71,7 +71,7 @@ function Header() {
             ['Contact', '/contact'],
             ['Resume', '/resume'],
           ].map(([label, href]) => (
-            <Link key={href} href={href} className="text-sm text-muted-foreground hover:text-foreground">
+            <Link key={href} href={href as string} className="text-sm text-muted-foreground hover:text-foreground">
               {label}
             </Link>
           ))}
@@ -110,7 +110,7 @@ function Footer() {
               ['Contact', '/contact'],
               ['Resume', '/resume'],
             ].map(([label, href]) => (
-              <Link key={href} href={href} className="hover:text-foreground">
+              <Link key={href} href={href as string} className="hover:text-foreground">
                 {label}
               </Link>
             ))}
