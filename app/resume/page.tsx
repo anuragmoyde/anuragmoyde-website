@@ -23,7 +23,7 @@ export default function ResumePage() {
           <div className="flex flex-col sm:flex-row gap-4 print:hidden">
             <Button asChild size="lg" className="bg-primary/90 hover:bg-primary">
               <a 
-                href="/Anurag_Moyde_resume_aug21.pdf" 
+                href="/resume_aug21 (1).pdf" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex items-center gap-2"
@@ -50,7 +50,7 @@ export default function ResumePage() {
             
             <Button asChild variant="outline" size="lg">
               <a 
-                href="/Anurag_Moyde_resume_aug21.pdf" 
+                href="/resume_aug21 (1).pdf" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex items-center gap-2"
