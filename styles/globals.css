@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* See app/globals.css for CSS variables; this file ensures editors pick up Tailwind in styles/ too. */ 
